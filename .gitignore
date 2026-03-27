@@ -1,28 +1,40 @@
-# Development documentation (local only, not for Git)
-devlogs/
-conclusions/
-researches/
-
 # Python
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Virtual environments
+*.so
+.Python
 venv/
 env/
 ENV/
+.venv
+
+# 环境变量和配置（重要！）
+.env
+.env.local
+.env.*.local
+
+# 日志
+*.log
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
 
 # IDE
 .vscode/
 .idea/
 *.swp
-
-# OS
+*.swo
 .DS_Store
-node_modules/
-**/node_modules/backend/celerybeat-schedule*
-backend/.crawl_cache/
-backend/celerybeat-schedule
-backend/reproduce_sina.py
-backend/checkpoints/
+
+# 临时文件
+*.tmp
+*.bak
+*.backup
+
+# 数据库文件
+*.db
+*.sqlite
+
+# 报告文件（可选）
+/tmp/summary_*.md
